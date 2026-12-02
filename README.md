@@ -141,6 +141,6 @@ Generates trajectory overlays, time-series plots, and metric summary figures fro
 python3 mkem1883_controller/mkem1883_controller/plot_results.py \
   --bags-dir results/bags \
   --csv results/group4_results.csv \
-  --seed 1 \
+  --seed 7 \
   --out-dir results/figures
 ```
