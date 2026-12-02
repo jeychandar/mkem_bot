@@ -1,0 +1,23 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+[INFO] [1795790751.741739314] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1795790751.741751895] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1795790751.743950865] [rosbag2_recorder]: Starting recording to '/home/aruvii/Downloads/AMR/mkem1883_wheeled/results/bags/action_selection_s3'
+[INFO] [1795790751.744623783] [rosbag2_recorder]: Listening for topics...
+[INFO] [1795790751.744632014] [rosbag2_recorder]: Recording...
+[INFO] [1795790751.744709624] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1795790751.744757819] [rosbag2_recorder]: use_sim_time set, waiting for /clock before starting recording...
+[INFO] [1795790752.005379623] [rosbag2_recorder]: Sim time /clock found, starting recording.
+[INFO] [1795790752.010088486] [rosbag2_recorder]: Subscribed to topic '/bumper'
+[INFO] [1795790752.012741897] [rosbag2_recorder]: Subscribed to topic '/ground_truth/odom'
+[INFO] [1795790752.014188847] [rosbag2_recorder]: Subscribed to topic '/imu'
+[INFO] [1795790752.014655002] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1795790752.015542041] [rosbag2_recorder]: Subscribed to topic '/sonar/front'
+[INFO] [1795790752.015968814] [rosbag2_recorder]: Subscribed to topic '/sonar/right'
+[INFO] [1795790752.016346851] [rosbag2_recorder]: Subscribed to topic '/sonar/left'
+[INFO] [1795790753.394805724] [rosbag2_recorder]: Subscribed to topic '/cmd_vel'
+[INFO] [1795790753.394848069] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1795790753.394854034] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1795790783.244011840] [rosbag2_recorder]: Pausing recording.
+[INFO] [1795790783.244096677] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1795790783.247918594] [rosbag2_recorder]: Recording stopped
+[INFO] [1795790783.249401221] [rosbag2_recorder]: Event publisher thread: Exited

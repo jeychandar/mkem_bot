@@ -1,0 +1,23 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+[INFO] [1795790413.853018229] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1795790413.853149572] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1795790413.856624130] [rosbag2_recorder]: Starting recording to '/home/aruvii/Downloads/AMR/mkem1883_wheeled/results/bags/priority_s11'
+[INFO] [1795790413.857875826] [rosbag2_recorder]: Listening for topics...
+[INFO] [1795790413.857894857] [rosbag2_recorder]: Recording...
+[INFO] [1795790413.857909111] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1795790413.857939349] [rosbag2_recorder]: use_sim_time set, waiting for /clock before starting recording...
+[INFO] [1795790414.109015522] [rosbag2_recorder]: Sim time /clock found, starting recording.
+[INFO] [1795790414.113725874] [rosbag2_recorder]: Subscribed to topic '/bumper'
+[INFO] [1795790414.116369624] [rosbag2_recorder]: Subscribed to topic '/ground_truth/odom'
+[INFO] [1795790414.118429726] [rosbag2_recorder]: Subscribed to topic '/imu'
+[INFO] [1795790414.119166561] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1795790414.120125003] [rosbag2_recorder]: Subscribed to topic '/sonar/front'
+[INFO] [1795790414.120751321] [rosbag2_recorder]: Subscribed to topic '/sonar/right'
+[INFO] [1795790414.121320730] [rosbag2_recorder]: Subscribed to topic '/sonar/left'
+[INFO] [1795790415.498945689] [rosbag2_recorder]: Subscribed to topic '/cmd_vel'
+[INFO] [1795790415.498992070] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1795790415.498999208] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1795790445.599112068] [rosbag2_recorder]: Pausing recording.
+[INFO] [1795790445.599174174] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1795790445.604320771] [rosbag2_recorder]: Recording stopped
+[INFO] [1795790445.605063008] [rosbag2_recorder]: Event publisher thread: Exited

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.bin
+build/
+dist/
+.DS_Store

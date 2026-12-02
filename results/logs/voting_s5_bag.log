@@ -1,0 +1,23 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+[INFO] [1795791176.464958828] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1795791176.464981014] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1795791176.467173676] [rosbag2_recorder]: Starting recording to '/home/aruvii/Downloads/AMR/mkem1883_wheeled/results/bags/voting_s5'
+[INFO] [1795791176.467849112] [rosbag2_recorder]: Listening for topics...
+[INFO] [1795791176.467858650] [rosbag2_recorder]: Recording...
+[INFO] [1795791176.468083808] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1795791176.468128490] [rosbag2_recorder]: use_sim_time set, waiting for /clock before starting recording...
+[INFO] [1795791176.698873019] [rosbag2_recorder]: Sim time /clock found, starting recording.
+[INFO] [1795791176.704053021] [rosbag2_recorder]: Subscribed to topic '/bumper'
+[INFO] [1795791176.706550337] [rosbag2_recorder]: Subscribed to topic '/ground_truth/odom'
+[INFO] [1795791176.708605747] [rosbag2_recorder]: Subscribed to topic '/imu'
+[INFO] [1795791176.709377972] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1795791176.710291852] [rosbag2_recorder]: Subscribed to topic '/sonar/front'
+[INFO] [1795791176.710546739] [rosbag2_recorder]: Subscribed to topic '/sonar/right'
+[INFO] [1795791176.710803905] [rosbag2_recorder]: Subscribed to topic '/sonar/left'
+[INFO] [1795791178.195218867] [rosbag2_recorder]: Subscribed to topic '/cmd_vel'
+[INFO] [1795791178.195265286] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1795791178.195273577] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1795791208.625774001] [rosbag2_recorder]: Pausing recording.
+[INFO] [1795791208.625862078] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1795791208.630906985] [rosbag2_recorder]: Recording stopped
+[INFO] [1795791208.631562709] [rosbag2_recorder]: Event publisher thread: Exited

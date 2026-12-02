@@ -1,0 +1,8 @@
+[INFO] [1795791071.515632748] [mkem_behaviour_controller]: Started controller mechanism=voting headingA=180.0deg headingB=90.0deg @ 20 Hz
+[INFO] [1795791071.699974272] [mkem_behaviour_controller]: [t=1.65s] Phase -> ALIGN_A (yaw=-155.4 deg)
+[INFO] [1795791072.949564619] [mkem_behaviour_controller]: [t=2.90s] Phase -> LEG_A (yaw=-178.1 deg)
+[INFO] [1795791082.951001382] [mkem_behaviour_controller]: [t=12.90s] Phase -> STOP_MID (yaw=-179.0 deg)
+[INFO] [1795791085.451082389] [mkem_behaviour_controller]: [t=15.40s] Phase -> ALIGN_B (yaw=-179.0 deg)
+[INFO] [1795791087.350747444] [mkem_behaviour_controller]: [t=17.30s] Phase -> LEG_B (yaw=92.0 deg)
+[INFO] [1795791097.350925645] [mkem_behaviour_controller]: [t=27.30s] Phase -> END (yaw=88.9 deg)
+[INFO] [1795791099.851310659] [mkem_behaviour_controller]: [t=29.80s] Task sequence completed.

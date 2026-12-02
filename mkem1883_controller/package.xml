@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>mkem1883_controller</name>
+  <version>1.0.0</version>
+  <description>MKEM1883 Assignment 1 Group 4 behaviour-based controllers (priority, action-selection, voting/DAMN) and evaluation tools.</description>
+  <maintainer email="group4@utm.my">MKEM1883 Group 4</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>mkem1883_wheeled</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
